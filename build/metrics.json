@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-10",
+  "corpus": {
+    "bytes": 3105351,
+    "counts": {
+      "BATCH": 128,
+      "PACK": 4250,
+      "ITEM": 21274,
+      "REV": 640,
+      "VOID": 180,
+      "FINAL": 128
+    },
+    "total_labels": 26600,
+    "packages": 4250,
+    "items": 21274,
+    "voided": 180,
+    "expected_available": 4070,
+    "residual_tail_bytes": 97
+  },
+  "first_preview": {
+    "pid": "PKG-000001",
+    "pack_start_offset": 108,
+    "preview_ready_end_offset": 784,
+    "definition": "pack_start_offset=<PACK 的 '<' 绝对字节位；preview_ready_end_offset=首个 </PACK> 结束后的排他偏移，即作业屏首条预览记录可完整呈现的字节位"
+  },
+  "resume": {
+    "route_a": {
+      "cut": 1552675,
+      "replay_bytes": 0,
+      "rescan_bytes": 0,
+      "matches": true,
+      "elapsed_s": 0.38662279100026353
+    },
+    "route_b_mid": {
+      "cut": 1552675,
+      "checkpoint_offset": 1538594,
+      "replay_bytes": 14081,
+      "rebuild_span_bytes": 1566757,
+      "matches": true,
+      "elapsed_s": 0.9250859550011228
+    },
+    "route_b_worst_grid": {
+      "cut": 2621440,
+      "checkpoint_offset": 2597257,
+      "replay_bytes": 24183
+    },
+    "gap_grid": {
+      "size_bytes": 3105351,
+      "n_final_boundaries": 128,
+      "grid_step": 32768,
+      "worst_cut": 2621440,
+      "worst_replay_bytes": 24183,
+      "max_gap_ratio": 0.007788,
+      "sample": [
+        [
+          32768,
+          8007
+        ],
+        [
+          65536,
+          16110
+        ],
+        [
+          98304,
+          23352
+        ],
+        [
+          131072,
+          6889
+        ],
+        [
+          163840,
+          14669
+        ],
+        [
+          196608,
+          22596
+        ],
+        [
+          229376,
+          6089
+        ],
+        [
+          262144,
+          14439
+        ]
+      ]
+    },
+    "chosen_hybrid_live_rescan_bytes": 0,
+    "chosen_hybrid_restart_worst_rescan_bytes": 24183
+  },
+  "stress": {
+    "byte": [
+      {
+        "mode": "byte",
+        "elapsed_s": 1.0097,
+        "maxrss_kb": 26572,
+        "bytes": 3105351,
+        "start_events": {
+          "BATCH": 128,
+          "PACK": 4250,
+          "ITEM": 21274,
+          "REV": 640,
+          "VOID": 180,
+          "FINAL": 128
+        },
+        "n_packages": 4250,
+        "n_batches": 128,
+        "n_boundaries": 128,
+        "state_counts": {
+          "AVAILABLE": 4070,
+          "VOID": 180
+        },
+        "available": 4070,
+        "first_preview_pid": "PKG-000001",
+        "first_preview_start": 108,
+        "first_preview_end": 784,
+        "parser_offset": 3105351,
+        "tail_incomplete": true
+      },
+      {
+        "mode": "byte",
+        "elapsed_s": 1.0317,
+        "maxrss_kb": 26608,
+        "bytes": 3105351,
+        "start_events": {
+          "BATCH": 128,
+          "PACK": 4250,
+          "ITEM": 21274,
+          "REV": 640,
+          "VOID": 180,
+          "FINAL": 128
+        },
+        "n_packages": 4250,
+        "n_batches": 128,
+        "n_boundaries": 128,
+        "state_counts": {
+          "AVAILABLE": 4070,
+          "VOID": 180
+        },
+        "available": 4070,
+        "first_preview_pid": "PKG-000001",
+        "first_preview_start": 108,
+        "first_preview_end": 784,
+        "parser_offset": 3105351,
+        "tail_incomplete": true
+      }
+    ],
+    "burst": [
+      {
+        "mode": "burst",
+        "elapsed_s": 0.386,
+        "maxrss_kb": 27632,
+        "bytes": 3105351,
+        "start_events": {
+          "BATCH": 128,
+          "PACK": 4250,
+          "ITEM": 21274,
+          "REV": 640,
+          "VOID": 180,
+          "FINAL": 128
+        },
+        "n_packages": 4250,
+        "n_batches": 128,
+        "n_boundaries": 128,
+        "state_counts": {
+          "AVAILABLE": 4070,
+          "VOID": 180
+        },
+        "available": 4070,
+        "first_preview_pid": "PKG-000001",
+        "first_preview_start": 108,
+        "first_preview_end": 784,
+        "parser_offset": 3105351,
+        "tail_incomplete": true,
+        "n_chunks": 12,
+        "chunk_sizes": [
+          1242140,
+          169519,
+          169519,
+          169519,
+          169519,
+          169519,
+          169519,
+          169519,
+          169519,
+          169519,
+          169519,
+          168021
+        ]
+      },
+      {
+        "mode": "burst",
+        "elapsed_s": 0.3874,
+        "maxrss_kb": 27620,
+        "bytes": 3105351,
+        "start_events": {
+          "BATCH": 128,
+          "PACK": 4250,
+          "ITEM": 21274,
+          "REV": 640,
+          "VOID": 180,
+          "FINAL": 128
+        },
+        "n_packages": 4250,
+        "n_batches": 128,
+        "n_boundaries": 128,
+        "state_counts": {
+          "AVAILABLE": 4070,
+          "VOID": 180
+        },
+        "available": 4070,
+        "first_preview_pid": "PKG-000001",
+        "first_preview_start": 108,
+        "first_preview_end": 784,
+        "parser_offset": 3105351,
+        "tail_incomplete": true,
+        "n_chunks": 12,
+        "chunk_sizes": [
+          1242140,
+          169519,
+          169519,
+          169519,
+          169519,
+          169519,
+          169519,
+          169519,
+          169519,
+          169519,
+          169519,
+          168021
+        ]
+      }
+    ],
+    "tree": [
+      {
+        "mode": "tree",
+        "elapsed_s": 0.2978,
+        "maxrss_kb": 48672,
+        "nodes": 26601,
+        "bytes": 3105351,
+        "tree_kept_alive": true
+      }
+    ],
+    "open-batches": [
+      {
+        "mode": "open_batches_probe",
+        "elapsed_s": 0.0307,
+        "maxrss_kb": 31432,
+        "n_open_batches": 2000,
+        "n_packages": 16000,
+        "n_items": 80000,
+        "rss_per_package_bytes": 2011.6,
+        "all_draft": true
+      }
+    ]
+  },
+  "pytest_summary": "45 tests, 0 failures, 0 errors, 0 skipped (28.0s)",
+  "timings": {
+    "generate_corpus_s": 0.052,
+    "verify_bytewise_equivalence_s": 0.954,
+    "pytest_s": 28.0,
+    "verify_total_s": 47.4
+  },
+  "checks": [
+    {
+      "gate": "G1-全切法等价",
+      "name": "标签总数精确为 26600（含 4250 包 / 21274 器械）",
+      "ok": true,
+      "detail": "{\"BATCH\": 128, \"PACK\": 4250, \"ITEM\": 21274, \"REV\": 640, \"VOID\": 180, \"FINAL\": 128}"
+    },
+    {
+      "gate": "G1-全切法等价",
+      "name": "未闭合残尾不产生记录且被标记",
+      "ok": true,
+      "detail": "tail_state=6"
+    },
+    {
+      "gate": "G1-全切法等价",
+      "name": "12 种切分策略（1/2/3 字节、定长、随机、突发长块）事件流逐键等价",
+      "ok": true,
+      "detail": "mismatch=[]"
+    },
+    {
+      "gate": "G1-全切法等价",
+      "name": "3.1MB 语料逐字节灌入与一次读完事件完全吻合",
+      "ok": true,
+      "detail": "events=30978"
+    },
+    {
+      "gate": "G1-全切法等价",
+      "name": "各切分下台账规范化快照（包/条目/状态/偏移/边界）完全一致",
+      "ok": true,
+      "detail": "mismatch=[]"
+    },
+    {
+      "gate": "G1-全切法等价",
+      "name": "陷阱样本 628 字节在全部 629 个切点位两刀切等价",
+      "ok": true,
+      "detail": "bad_cuts=0"
+    },
+    {
+      "gate": "G2-转义实体还原",
+      "name": "XML 实体 / 数字字符实体 / 反斜杠转义全部还原",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "gate": "G2-转义实体还原",
+      "name": "引号内原始尖括号与跨块实体/转义还原为预期语义串",
+      "ok": true,
+      "detail": "'raw:<a>b>c | ent:<x>&y | esc:<中文 | q:\"end'"
+    },
+    {
+      "gate": "G2-转义实体还原",
+      "name": "老正则在引号内尖括号处被切碎（对照实证）",
+      "ok": true,
+      "detail": "shredded_fragment='<PACK id=\"PKG-T1\" bid=\"BT\" pot=\"POT-T\" seq=\"1\" operator=\"王秀兰'"
+    },
+    {
+      "gate": "G3-终审零误入库与断点续传",
+      "name": "全量台账：4070 有效未作废包入可用库存、180 作废包排除",
+      "ok": true,
+      "detail": "{\"AVAILABLE\": 4070, \"VOID\": 180}"
+    },
+    {
+      "gate": "G3-终审零误入库与断点续传",
+      "name": "180 个作废包编号与生成清单一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "gate": "G3-终审零误入库与断点续传",
+      "name": "首条预览记录定位（PKG-000001）",
+      "ok": true,
+      "detail": "first_preview=('PKG-000001', 108, 784)"
+    },
+    {
+      "gate": "G3-终审零误入库与断点续传",
+      "name": "终审前任何打包/修订/作废标签都不折算可用包（作业屏仅预览 8 草稿）",
+      "ok": true,
+      "detail": "{\"DRAFT\": 8, \"VOID\": 1}"
+    },
+    {
+      "gate": "G3-终审零误入库与断点续传",
+      "name": "路线A 断流按偏移续读：台账与一次读完吻合且重扫 0 字节",
+      "ok": true,
+      "detail": "cut=1552675 replay=0 time=0.387s"
+    },
+    {
+      "gate": "G3-终审零误入库与断点续传",
+      "name": "路线B 终审检查点回退重扫：重建台账完全吻合",
+      "ok": true,
+      "detail": "O=1538594 replay=14081B span=1566757B time=0.925s"
+    },
+    {
+      "gate": "G3-终审零误入库与断点续传",
+      "name": "路线B 最大重扫缺口演练（网格最差点）重建吻合",
+      "ok": true,
+      "detail": "cut=2621440 O=2597257 replay=24183B"
+    },
+    {
+      "gate": "G3-终审零误入库与断点续传",
+      "name": "终审边界间距有界：最坏重扫 < 64KiB 且占流 < 2%",
+      "ok": true,
+      "detail": "worst_replay=24183B ratio=0.7788%"
+    },
+    {
+      "gate": "G3-终审零误入库与断点续传",
+      "name": "发放扣减幂等：断流重试同一请求返回原单且不二次扣库存",
+      "ok": true,
+      "detail": "order=SO-000001"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "同一手术-终审前扣留",
+      "ok": true,
+      "detail": "expected=DENY_NOT_FINAL actual=DENY_NOT_FINAL"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "同一手术-含作废包扣留",
+      "ok": true,
+      "detail": "expected=DENY_VOID actual=DENY_VOID"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "消费旧投影卡壳-拒绝放行",
+      "ok": true,
+      "detail": "expected=STALE_PROJECTION actual=STALE_PROJECTION"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "终审后修订-扣留待再确认",
+      "ok": true,
+      "detail": "expected=DENY_REVISED actual=DENY_REVISED"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "修订再终审后-OR01顺畅领包",
+      "ok": true,
+      "detail": "expected=ISSUED actual=ISSUED"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "断点重试-幂等不重扣",
+      "ok": true,
+      "detail": "expected=DUPLICATE actual=DUPLICATE"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "锅挂生物隔离锁-拒发",
+      "ok": true,
+      "detail": "expected=DENY_BIO_LOCK actual=DENY_BIO_LOCK"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "解除隔离锁-OR03领包",
+      "ok": true,
+      "detail": "expected=ISSUED actual=ISSUED"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "缺手术排期-拒发",
+      "ok": true,
+      "detail": "expected=DENY_NO_SCHEDULE actual=DENY_NO_SCHEDULE"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "补排期后-OR04领包",
+      "ok": true,
+      "detail": "expected=ISSUED actual=ISSUED"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "撤掉手术排期-拒发",
+      "ok": true,
+      "detail": "expected=DENY_NO_SCHEDULE actual=DENY_NO_SCHEDULE"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "恢复排期后-OR06领包",
+      "ok": true,
+      "detail": "expected=ISSUED actual=ISSUED"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "隔壁无隔离且排期有效-顺畅领包",
+      "ok": true,
+      "detail": "expected=ISSUED actual=ISSUED"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "延迟终审包-终审前拒发",
+      "ok": true,
+      "detail": "expected=DENY_NOT_FINAL actual=DENY_NOT_FINAL"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "收到终审确认-状态变态后领包",
+      "ok": true,
+      "detail": "expected=ISSUED actual=ISSUED"
+    },
+    {
+      "gate": "G4-发放台场景",
+      "name": "既往领包单按编号回溯且记录冻结只读（6 单 / 8 包已签出 / 1 作废）",
+      "ok": true,
+      "detail": "orders=['SO-000001', 'SO-000002', 'SO-000003', 'SO-000004', 'SO-000005', 'SO-000006']"
+    },
+    {
+      "gate": "G5-pytest",
+      "name": "tests/ 全套 pytest 通过（JUnit 解析）",
+      "ok": true,
+      "detail": "45 tests, 0 failures, 0 errors, 0 skipped (28.0s)"
+    },
+    {
+      "gate": "G6-施压指标",
+      "name": "byte 第1次 26600标签全量跑完 <5s 且 RSS<32MiB",
+      "ok": true,
+      "detail": "time=1.0097s rss=26572KB (25.9MiB)"
+    },
+    {
+      "gate": "G6-施压指标",
+      "name": "byte 第2次 26600标签全量跑完 <5s 且 RSS<32MiB",
+      "ok": true,
+      "detail": "time=1.0317s rss=26608KB (26.0MiB)"
+    },
+    {
+      "gate": "G6-施压指标",
+      "name": "burst 第1次 26600标签全量跑完 <5s 且 RSS<32MiB",
+      "ok": true,
+      "detail": "time=0.386s rss=27632KB (27.0MiB)"
+    },
+    {
+      "gate": "G6-施压指标",
+      "name": "burst 第2次 26600标签全量跑完 <5s 且 RSS<32MiB",
+      "ok": true,
+      "detail": "time=0.3874s rss=27620KB (27.0MiB)"
+    },
+    {
+      "gate": "G6-对照",
+      "name": "整树驻内存方案被淘汰且实测越线（仅对照）",
+      "ok": true,
+      "detail": "tree rss=48672KB nodes=26601"
+    }
+  ],
+  "all_passed": true
+}

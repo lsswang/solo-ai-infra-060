@@ -1,0 +1,18 @@
+{
+  "size_bytes": 3105351,
+  "counts": {
+    "BATCH": 128,
+    "PACK": 4250,
+    "ITEM": 21274,
+    "REV": 640,
+    "VOID": 180,
+    "FINAL": 128
+  },
+  "total_labels": 26600,
+  "n_packages": 4250,
+  "n_items": 21274,
+  "voided": 180,
+  "expected_available": 4070,
+  "first_pid": "PKG-000001",
+  "residual_tail_bytes": 97
+}
